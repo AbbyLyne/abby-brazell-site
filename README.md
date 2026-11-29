@@ -36,7 +36,9 @@ No install needed. Download or clone the repo and open `public/index.html` in a 
 
 ## Projects
 
-- **[Seeing Things](https://abbylyne.github.io/seeing-things/)**: a "museum of patterns" where each exhibit tests a pattern in real data. Built with SQL (dbt on DuckDB), Python, R and Power BI. First exhibit: [Does pole position decide an F1 race?](https://abbylyne.github.io/seeing-things/stories/f1-pole-position.html) ([code](https://github.com/AbbyLyne/seeing-things))
+- **[Seeing Things](https://abbylyne.github.io/seeing-things/)**: a "museum of patterns" where each exhibit tests whether a pattern is real or just noise. Built with SQL (dbt on DuckDB), Python, R and Power BI. ([code](https://github.com/AbbyLyne/seeing-things))
+  - Exhibit 2: [Was the seed packet lying, or were you unlucky?](https://abbylyne.github.io/seeing-things/stories/seed-simulator.html)
+  - Exhibit 1: [Does pole position decide an F1 race?](https://abbylyne.github.io/seeing-things/stories/f1-pole-position.html)
 - **[Fabric Footprint](https://github.com/AbbyLyne/sustainable-fashion-analytics)**: an end-to-end pipeline estimating the environmental footprint of clothing sold in New Zealand (in progress).
 
 ## Roadmap
